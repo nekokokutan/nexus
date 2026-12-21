@@ -1,8 +1,10 @@
-<p align="center"><img src="media/logo.png" width="360" alt="7ZONE Nexus"></p>
+# 7ZONE Nexus
 
 **A free After Effects panel.** A browser, a document viewer, subtitles, downloads, media tools, a background render queue and 40+ animation tools, all without leaving After Effects.
 
 Most of an animator's day isn't animating. It's hunting references, reading the client's PDF, converting a video, writing subtitles, renaming layers, fixing eases. Nexus puts all of that in one panel.
+
+<img src="media/nexus.gif" width="100%" alt="Nexus">
 
 ### What's inside
 
