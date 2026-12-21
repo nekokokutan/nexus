@@ -1,6 +1,6 @@
 <p align="center"><img src="media/banner.png" alt="7ZONE Nexus, a free After Effects panel" width="100%"></p>
 
-<h3 align="center">A browser, docs, subtitles, downloads, media tools, a render queue<br>and 40+ animation tools, all inside After Effects.</h3>
+<h3 align="center">A free After Effects panel for animators and editors who are tired of switching apps.</h3>
 
 <p align="center">
   Most of an animator's day isn't animating. It's hunting references, reading the client's PDF,<br>
@@ -10,6 +10,10 @@
 <p align="center">
   <a href="../../releases/latest"><img src="media/download.png" alt="Download Nexus" width="360"></a>
 </p>
+
+<p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
+
+<p align="center"><b>Free · Windows 64-bit only · After Effects 2024 and 2025 · English and Portuguese</b></p>
 
 <p align="center"><a href="../../releases/latest">All downloads</a> · <a href="https://7zone.com.br/help">Help</a></p>
 
@@ -30,21 +34,33 @@
 - **Subtitles**: transcribe locally (nothing leaves your PC), fix the text, then create animated captions in 10 styles.
 - **Media**: convert video and audio, cut silences, clean a voice, split vocals, remove backgrounds, upscale 2x to 4x.
 - **Render**: a render queue in a separate process, so you keep working while it renders. Discord alerts when it's done.
-- **Audio**: a small mixer inside AE: tracks, buses, 29 effects, AI noise reduction, edit by text.
+- **Audio**: a small mixer inside AE: tracks, 29 effects, AI noise reduction, and cutting pauses and retakes from the transcript.
 - **Notes, Time, Games**: project notes with timecode links, real time tracking per project, and 26 games, most of them teaching After Effects.
 
 </details>
 
 ## ✦ Install
 
-1. Download `7ZONE-Nexus-Setup.exe` from **[Releases](../../releases/latest)** and run it.
-2. Open After Effects, then **Window › Extensions › 7ZONE Nexus**.
+1. Save your project and close After Effects.
+2. Download `7ZONE-Nexus-Setup.exe` from **[Releases](../../releases/latest)** and run it. Windows asks for permission because a small helper plug-in goes into the After Effects folder.
+3. Open After Effects and go to **Window › Extensions › 7ZONE Nexus**. A short setup helps you pick your language and tabs.
 
-Windows 64-bit · tested on After Effects 2024 and 2025 · macOS is not supported. Free: no account, no activation. It also comes with every [7ZONE plug-in pack](https://nekokokutan.gumroad.com/l/7zone_plugins_ae).
+**Why is it over 500 MB?** The AI models (subtitles, background removal, depth, upscale) and FFmpeg, the video converter, come inside. That's why those tools run on your PC instead of on a website.
 
-Windows may show a blue "Windows protected your PC" screen for new apps: click **More info → Run anyway**.
+The setup also offers free trials of our [paid plug-ins](https://github.com/nekokokutan/ae-plugins). They're optional and start unticked. Nexus also comes with every [7ZONE plug-in pack](https://nekokokutan.gumroad.com/l/7zone_plugins_ae). Nexus itself is free: no account needed, no activation. Tested on After Effects 2024 and 2025, no macOS version.
 
-When a new version is out, the panel tells you and downloads it from this page's Releases. The installer only runs if its SHA-256 matches.
+## ✦ Is it safe?
+
+- **Who makes it:** Neko_Kokutan, under the name 7ZONE. Nexus is closed source, so the code isn't on this page.
+- **What goes online:** the browser, downloads and update checks. Subtitles, background removal, upscale and noise reduction run on your PC. Signing in with Discord is optional: it saves your Nexus settings and your PC's name to your 7ZONE account.
+- **Error reports:** if something breaks, Nexus sends a report to 7zone.com.br by itself: the error, the last buttons you clicked, your After Effects version, your PC specs and a random ID. File paths are removed first. There's no off switch, but **Settings › Bugs and crashes** shows exactly what is sent.
+- **Discord:** if Discord is open, your profile can show the project and comp you're working on. You can hide the names or turn it off in the Discord tab. Render alerts are off until you turn them on and add your own webhook (a link that lets Nexus post in your channel).
+- **Updates:** a new version downloads from this page's Releases, gets checked to be the real file (SHA-256) and installs after you close After Effects. You can turn that off in **Settings › Startup**.
+
+> [!CAUTION]
+> **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
+>
+> To open it, click **More info → Run anyway**. Want to check your file first? Its SHA-256 is next to the download on the [release page](../../releases/latest). In PowerShell, run `Get-FileHash` on the file and compare.
 
 ## ✦ Our other apps
 
@@ -59,4 +75,4 @@ When a new version is out, the panel tells you and downloads it from this page's
 
 ---
 
-<p><sub>Clips recorded from the real panel. Nexus is closed source: this page hosts the downloads and shows what's inside. © 7ZONE.</sub></p>
+<p><sub>Clips recorded from the real panel. This page hosts the downloads and shows what Nexus does. © 7ZONE.</sub></p>
