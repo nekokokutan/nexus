@@ -53,7 +53,7 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 
 - **Who makes it:** Neko_Kokutan, under the name 7ZONE. Nexus is closed source, so the code isn't on this page.
 - **What goes online:** the browser, downloads and update checks. Subtitles, background removal, upscale and noise reduction run on your PC. Signing in with Discord is optional: it saves your Nexus settings and your PC's name to your 7ZONE account.
-- **Error reports:** if something breaks, Nexus sends a report to 7zone.com.br by itself: the error, the last buttons you clicked, your After Effects version, your PC specs and a random ID. File paths are removed first. There's no off switch, but **Settings › Bugs and crashes** shows exactly what is sent.
+- **Error reports:** if something breaks, Nexus sends a report to 7zone.com.br by itself: the error, the last buttons you clicked, your After Effects version, your PC specs, whether our paid plug-ins are activated, and a random ID. File paths are removed first. There's no off switch, but **Settings › Bugs and crashes** shows exactly what is sent.
 - **Discord:** if Discord is open, your profile can show the project and comp you're working on. You can hide the names or turn it off in the Discord tab. Render alerts are off until you turn them on and add your own webhook (a link that lets Nexus post in your channel).
 - **Updates:** a new version downloads from this page's Releases, gets checked to be the real file (SHA-256) and installs after you close After Effects. You can turn that off in **Settings › Startup**.
 
