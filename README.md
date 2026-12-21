@@ -13,7 +13,7 @@
 
 <p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
 
-<p align="center"><b>Free · Windows 64-bit only · After Effects 2024 and 2025 · English and Portuguese</b></p>
+<p align="center"><b>Free · Windows 64-bit only · After Effects 2024 and 2025 · English and Portuguese</b> · about 500 MB</p>
 
 <p align="center"><a href="../../releases/latest">All downloads</a> · <a href="https://7zone.com.br/help">Help</a></p>
 
@@ -45,7 +45,7 @@
 2. Download `7ZONE-Nexus-Setup.exe` from **[Releases](../../releases/latest)** and run it. Windows asks for permission because a small helper plug-in goes into the After Effects folder.
 3. Open After Effects and go to **Window › Extensions › 7ZONE Nexus**. A short setup helps you pick your language and tabs.
 
-**Why is it over 500 MB?** The AI models (subtitles, background removal, depth, upscale) and FFmpeg, the video converter, come inside. That's why those tools run on your PC instead of on a website.
+**Why is it so big?** The AI models (subtitles, background removal, depth, upscale) and FFmpeg, the video converter, come inside. That's why those tools run on your PC instead of on a website.
 
 The setup also offers free trials of our [paid plug-ins](https://github.com/nekokokutan/ae-plugins). They're optional and start unticked. Nexus also comes with every [7ZONE plug-in pack](https://nekokokutan.gumroad.com/l/7zone_plugins_ae). Nexus itself is free: no account needed, no activation. Tested on After Effects 2024 and 2025, no macOS version.
 
@@ -54,7 +54,7 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 - **Who makes it:** Neko_Kokutan, under the name 7ZONE. Nexus is closed source, so the code isn't on this page.
 - **What goes online:** the browser, downloads and update checks. Subtitles, background removal, upscale and noise reduction run on your PC. Signing in with Discord is optional: it saves your Nexus settings and your PC's name to your 7ZONE account.
 - **Error reports:** if something breaks, Nexus sends a report to 7zone.com.br by itself: the error, the last buttons you clicked, your After Effects version, your PC specs, whether our paid plug-ins are activated, and a random ID. File paths are removed first. There's no off switch, but **Settings › Bugs and crashes** shows exactly what is sent.
-- **Discord:** if Discord is open, your profile can show the project and comp you're working on. You can hide the names or turn it off in the Discord tab. Render alerts are off until you turn them on and add your own webhook (a link that lets Nexus post in your channel).
+- **Discord:** if Discord is open, your profile shows the project and comp you're working on. This starts on, so if you're on client work, hide the names or turn it off in the Discord tab. Render alerts are off until you turn them on and add your own webhook (a link that lets Nexus post in your channel).
 - **Updates:** a new version downloads from this page's Releases, gets checked to be the real file (SHA-256) and installs after you close After Effects. You can turn that off in **Settings › Startup**.
 
 > [!CAUTION]
