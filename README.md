@@ -11,7 +11,7 @@
   <a href="../../releases/latest"><img src="media/download.png" alt="Download Nexus" width="360"></a>
 </p>
 
-<p align="center"><a href="../../releases/latest">All downloads</a> · <a href="https://nekokokutan.gumroad.com/l/7zone_plugins_ae">7ZONE plug-ins</a> · <a href="https://7zone.com.br/help">Help</a></p>
+<p align="center"><a href="../../releases/latest">All downloads</a> · <a href="https://7zone.com.br/help">Help</a></p>
 
 <br>
 
@@ -21,12 +21,11 @@
 
 <p align="center"><img src="media/highlights.png" alt="40+ animation tools, browser and downloads, docs side by side, subtitles, media tools, render in the background, audio mixer, notes time and games, free" width="100%"></p>
 
-<p align="center"><img src="media/nexus.gif" alt="Nexus" width="100%"></p>
-
-## ✦ What's inside
+<details>
+<summary><b>Everything that's inside</b></summary>
 
 - **Tools (40+)**: an ease graph you drag, keyframe helpers, expressions with controls (overshoot, bounce, wiggle, pendulum, loop…), on-screen controllers, 72 text animation presets, rename, align, palettes, export to GIF / MP4 / WebM.
-- **Browser**: tabs, bookmarks, ad blocker. Right-click an image to drop it in the project. Download video or audio from most sites straight into the project folder.
+- **Browser**: tabs, bookmarks, ad blocker. Right-click an image to drop it in the project. Download video or audio from most sites straight into the project folder (only download what you have the rights to).
 - **Docs**: PDF (highlight, draw, write), Word, images, video. Two panes side by side to compare versions. Built-in image editor with PSD support.
 - **Subtitles**: transcribe locally (nothing leaves your PC), fix the text, then create animated captions in 10 styles.
 - **Media**: convert video and audio, cut silences, clean a voice, split vocals, remove backgrounds, upscale 2x to 4x.
@@ -34,12 +33,16 @@
 - **Audio**: a small mixer inside AE: tracks, buses, 29 effects, AI noise reduction, edit by text.
 - **Notes, Time, Games**: project notes with timecode links, real time tracking per project, and 26 games, most of them teaching After Effects.
 
+</details>
+
 ## ✦ Install
 
 1. Download `7ZONE-Nexus-Setup.exe` from **[Releases](../../releases/latest)** and run it.
 2. Open After Effects, then **Window › Extensions › 7ZONE Nexus**.
 
-Windows 64-bit · After Effects 2024 / 2025 · macOS is not supported. Free: no account, no activation. It also comes with every [7ZONE plug-in pack](https://nekokokutan.gumroad.com/l/7zone_plugins_ae).
+Windows 64-bit · tested on After Effects 2024 and 2025 · macOS is not supported. Free: no account, no activation. It also comes with every [7ZONE plug-in pack](https://nekokokutan.gumroad.com/l/7zone_plugins_ae).
+
+Windows may show a blue "Windows protected your PC" screen for new apps: click **More info → Run anyway**.
 
 When a new version is out, the panel tells you and downloads it from this page's Releases. The installer only runs if its SHA-256 matches.
 
