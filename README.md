@@ -1,34 +1,48 @@
-# 7ZONE Nexus
+<p align="center"><img src="media/banner.png" alt="7ZONE Nexus, a free After Effects panel" width="100%"></p>
 
-**A free After Effects panel.** A browser, a document viewer, subtitles, downloads, media tools, a background render queue and 40+ animation tools, all without leaving After Effects.
+<h3 align="center">A browser, docs, subtitles, downloads, media tools, a render queue<br>and 40+ animation tools, all inside After Effects.</h3>
 
-Most of an animator's day isn't animating. It's hunting references, reading the client's PDF, converting a video, writing subtitles, renaming layers, fixing eases. Nexus puts all of that in one panel.
+<p align="center">
+  Most of an animator's day isn't animating. It's hunting references, reading the client's PDF,<br>
+  converting a video, writing subtitles, renaming layers, fixing eases. Nexus puts all of that in one panel.
+</p>
 
-<img src="media/nexus.gif" width="100%" alt="Nexus">
+<p align="center">
+  <a href="../../releases/latest"><img src="media/download.png" alt="Download Nexus" width="360"></a>
+</p>
 
-### What's inside
+<p align="center"><a href="../../releases/latest">All downloads</a> · <a href="https://nekokokutan.gumroad.com/l/7zone_plugins_ae">7ZONE plug-ins</a> · <a href="https://7zone.com.br/help">Help</a></p>
 
-- **Tools (40+)** – ease graph you drag, keyframe helpers, expressions with controls (overshoot, bounce, wiggle, pendulum, loop…), on-screen controllers, 72 text animation presets, rename, align, palettes, export to GIF / MP4 / WebM.
-- **Browser** – tabs, bookmarks, ad blocker. Right-click an image to drop it in the project. Download video or audio from most sites straight into the project folder.
-- **Docs** – PDF (highlight, draw, write), Word, images, video. Two panes side by side to compare versions. Built-in image editor with PSD support.
-- **Subtitles** – transcribe locally (nothing leaves your PC), fix the text, then create animated captions in 10 styles.
-- **Media** – convert video and audio, cut silences, clean a voice, split vocals, remove backgrounds, upscale 2x–4x.
-- **Render** – a render queue in a separate process, so you keep working while it renders. Discord alerts when it's done.
-- **Audio** – a small mixer inside AE: tracks, buses, 29 effects, AI noise reduction, edit by text.
-- **Notes, Time, Games** – project notes with timecode links, real time tracking per project, and 26 games, most of them teaching After Effects.
+<br>
 
-### Details
+<p align="center"><img src="media/ease.gif" alt="Eases you can drag" width="100%"></p>
+<p align="center"><img src="media/search.gif" alt="Every tool, one search" width="100%"></p>
+<p align="center"><img src="media/tabs.gif" alt="A studio in one panel" width="100%"></p>
 
-- Windows 64-bit · After Effects 2024 / 2025
-- Free. No account, no activation.
-- Open it in **Window › Extensions › 7ZONE Nexus**.
+<p align="center"><img src="media/highlights.png" alt="40+ animation tools, browser and downloads, docs side by side, subtitles, media tools, render in the background, audio mixer, notes time and games, free" width="100%"></p>
 
-### Download
+<p align="center"><img src="media/nexus.gif" alt="Nexus" width="100%"></p>
 
-Get it on **[Gumroad](https://nekokokutan.gumroad.com/l/7zone_plugins_ae)** (pick the "Nexus" download). It also comes with every 7ZONE plug-in pack.
+## ✦ What's inside
+
+- **Tools (40+)**: an ease graph you drag, keyframe helpers, expressions with controls (overshoot, bounce, wiggle, pendulum, loop…), on-screen controllers, 72 text animation presets, rename, align, palettes, export to GIF / MP4 / WebM.
+- **Browser**: tabs, bookmarks, ad blocker. Right-click an image to drop it in the project. Download video or audio from most sites straight into the project folder.
+- **Docs**: PDF (highlight, draw, write), Word, images, video. Two panes side by side to compare versions. Built-in image editor with PSD support.
+- **Subtitles**: transcribe locally (nothing leaves your PC), fix the text, then create animated captions in 10 styles.
+- **Media**: convert video and audio, cut silences, clean a voice, split vocals, remove backgrounds, upscale 2x to 4x.
+- **Render**: a render queue in a separate process, so you keep working while it renders. Discord alerts when it's done.
+- **Audio**: a small mixer inside AE: tracks, buses, 29 effects, AI noise reduction, edit by text.
+- **Notes, Time, Games**: project notes with timecode links, real time tracking per project, and 26 games, most of them teaching After Effects.
+
+## ✦ Install
+
+1. Download `7ZONE-Nexus-Setup.exe` from **[Releases](../../releases/latest)** and run it.
+2. Open After Effects, then **Window › Extensions › 7ZONE Nexus**.
+
+Windows 64-bit · After Effects 2024 / 2025 · macOS is not supported. Free: no account, no activation. It also comes with every [7ZONE plug-in pack](https://nekokokutan.gumroad.com/l/7zone_plugins_ae).
+
+When a new version is out, the panel tells you and downloads it from this page's Releases. The installer only runs if its SHA-256 matches.
 
 ---
 
-Nexus is closed source. This page is just a showcase.
-
-© 7ZONE. All rights reserved.
+<p><sub>Clips recorded from the real panel. Nexus is closed source: this page hosts the downloads and shows what's inside. © 7ZONE.</sub></p>
