@@ -3,32 +3,40 @@
 <h3 align="center">A free After Effects panel for animators and editors who are tired of switching apps.</h3>
 
 <p align="center">
-  Most of an animator's day isn't animating. It's hunting references, reading the client's PDF,<br>
-  converting a video, writing subtitles, renaming layers, fixing eases. Nexus puts all of that in one panel.
+  Ease and rig faster, keep your references and client files open, and make subtitles,<br>
+  all without leaving After Effects.
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="media/download.png" alt="Download Nexus" width="360"></a>
+  <a href="../../releases/latest"><img src="media/download-size.png" alt="Download Nexus, free, about 500 MB" width="380"></a>
 </p>
 
-<p align="center"><b>✦ New in 2.7:</b> an optional <a href="#-is-it-safe">7ZONE account</a>. Your layout, favorites and presets come back on any PC. 2.7.1 makes the installer safer, so <b>use the latest one</b>.</p>
+<p align="center"><sub>Windows may show a blue "protected your PC" screen, because the installer has no paid signature yet.<br>Click <b>More info → Run anyway</b>, or <a href="#-is-it-safe">check the file first</a>.</sub></p>
 
-<p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
-
-<p align="center"><b>Free · Windows 64-bit only · After Effects 2024 and 2025 · English and Portuguese</b> · about 500 MB</p>
+<p align="center"><b>Windows 64-bit · After Effects 2024 or 2025 · about 500 MB</b> · in English and Portuguese</p>
+<p align="center"><b>Working for a client?</b> Two things start on: Discord shows your project and comp names, and Nexus reports its own errors to us. <a href="#-before-you-install">See what goes, and how to turn it off</a></p>
 
 <p align="center"><a href="../../releases/latest">All downloads</a> · <a href="https://7zone.com.br/help">Help</a></p>
 
 <br>
 
+## ✦ What you'll use it for
+
+**1. Animate faster.** An ease graph you drag, and 40+ tools you find in one search.
+
 <p align="center"><img src="media/ease.gif" alt="Eases you can drag" width="100%"></p>
 <p align="center"><img src="media/search.gif" alt="Every tool, one search" width="100%"></p>
+
+**2. Keep references and client files at hand.** Browser, PDFs, images and downloads in tabs, right next to your comp.
+
 <p align="center"><img src="media/tabs.gif" alt="A studio in one panel" width="100%"></p>
 
-<p align="center"><img src="media/highlights.png" alt="40+ animation tools, browser and downloads, docs side by side, subtitles, media tools, render in the background, audio mixer, notes time and games, free" width="100%"></p>
+**3. Make subtitles.** Nexus writes them down from your audio on your own PC, you fix the text, then pick one of 10 animated styles.
 
 <details>
-<summary><b>Everything that's inside</b></summary>
+<summary><b>Everything that's inside</b>: media tools, render queue, audio mixer, notes, time tracking and games</summary>
+
+<p align="center"><img src="media/highlights.png" alt="40+ animation tools, browser and downloads, docs side by side, subtitles, media tools, render in the background, audio mixer, notes time and games, free" width="100%"></p>
 
 - **Tools (40+)**: an ease graph you drag, keyframe helpers, expressions with controls (overshoot, bounce, wiggle, pendulum, loop…), on-screen controllers, 72 text animation presets, rename, align, palettes, export to GIF / MP4 / WebM.
 - **Browser**: tabs, bookmarks, ad blocker. Right-click an image to drop it in the project. Download video or audio from most sites straight into the project folder (only download what you have the rights to).
@@ -40,6 +48,17 @@
 - **Notes, Time, Games**: project notes with timecode links, real time tracking per project, and 26 games, most of them teaching After Effects.
 
 </details>
+
+## ✦ Before you install
+
+| What | Starts | What goes out | Turn it off |
+|---|---|---|---|
+| Error reports, to us | on | the error, the last buttons you clicked, app versions, your PC specs and a random ID. File paths, emails and comp and layer names are removed first, though a name may still slip through | **Settings › Bugs and crashes** |
+| Your Discord profile | on, if Discord is open | the project and comp you're working on | Discord tab: hide the names, or turn it off |
+
+Your projects, footage and renders are never uploaded by us. More in [Is it safe?](#-is-it-safe)
+
+<p align="center"><b>✦ New in 2.7:</b> an optional <a href="#-is-it-safe">7ZONE account</a>. Your layout, favorites and presets come back on any PC. 2.7.1 makes the installer safer, so <b>use the latest one</b>.</p>
 
 ## ✦ Install
 
@@ -66,6 +85,18 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 > **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
 >
 > To open it, click **More info → Run anyway**. Want to check your file first? Its SHA-256 is next to the download on the [release page](../../releases/latest). In PowerShell, run `Get-FileHash` on the file and compare.
+
+<details>
+<summary><b>🇧🇷 Em português</b></summary>
+<br>
+
+O **Nexus** é um painel grátis para o After Effects 2024 e 2025. Ele serve para três coisas: animar mais rápido (gráfico de ease e mais de 40 ferramentas numa busca), deixar referências e arquivos do cliente abertos do lado, e fazer legendas. Ocupa uns 500 MB e tem português.
+
+**Trabalha para cliente?** O nome do projeto aparece no seu perfil do Discord, e os erros do Nexus são enviados para nós. Os dois vêm ligados e dá para desligar: na guia Discord e em **Configurações › Bugs e travamentos**.
+
+**[Baixar](../../releases/latest)** · **[Ajuda](https://7zone.com.br/help)**
+
+</details>
 
 ## ✦ Come say hi
 
