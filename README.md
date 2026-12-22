@@ -11,7 +11,7 @@
   <a href="../../releases/latest"><img src="media/download.png" alt="Download Nexus" width="360"></a>
 </p>
 
-<p align="center"><b>✦ New in 2.7:</b> an optional <a href="#-is-it-safe">7ZONE account</a>. Your layout, favorites and presets come back on any PC.</p>
+<p align="center"><b>✦ New in 2.7:</b> an optional <a href="#-is-it-safe">7ZONE account</a>. Your layout, favorites and presets come back on any PC. 2.7.1 makes the installer safer, so <b>use the latest one</b>.</p>
 
 <p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
 
@@ -57,7 +57,7 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 
 - **Who makes it:** Neko_Kokutan, under the name 7ZONE. Nexus is closed source, so the code isn't on this page.
 - **What goes online:** the browser, downloads and update checks. Subtitles, background removal, upscale and noise reduction run on your PC. The 7ZONE account is optional: it keeps your layout, favorites, presets and options and brings them back on any PC. You sign in with a code sent to your email, no password. They're locked on your PC before they go up, and we can't open them. Save your recovery code: without it, or another signed-in PC, that copy can't be recovered. Signing in with Discord is optional too, for Games, alerts and the phone panel. If you click **Send feedback**, your message goes through our server to our Discord, where everyone can read it, without your name or email.
-- **Error reports:** if something breaks, Nexus sends a report to 7zone.com.br by itself: the error, the last buttons you clicked, your After Effects version, your PC specs, whether our paid plug-ins are activated, and a random ID. File paths, emails and the names of comps and layers are removed first, though a name may still slip through. **Settings › Bugs and crashes** shows exactly what is sent and lets you turn it off.
+- **Error reports:** if something breaks, Nexus sends a report to 7zone.com.br by itself: the error, the last buttons you clicked, your app and After Effects versions, your PC specs, your screen size, whether our paid plug-ins are activated, and a random ID. File paths, emails and the names of comps and layers are removed first, though a name may still slip through. **Settings › Bugs and crashes** shows exactly what is sent and lets you turn it off.
 - **Discord:** if Discord is open, your profile shows the project and comp you're working on. This starts on, so if you're on client work, hide the names or turn it off in the Discord tab. Render alerts are off until you turn them on and add your own webhook (a link that lets Nexus post in your channel).
 - **Updates:** a new version downloads from this page's Releases, only runs if our signature and its SHA-256 match, and installs after you close After Effects, never during a render. The panel shows the download as it goes. Prefer to be asked first? Turn off **Update without asking** in **Settings › About**.
 - **Your data:** what each app keeps, what goes online and how to delete it, in plain words, is in [Privacy](PRIVACY.md#nexus).
