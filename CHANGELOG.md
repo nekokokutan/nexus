@@ -2,6 +2,18 @@
 
 Versions before 2.5.0 predate GitHub. Their dates are the day each version was put together. Up to 1.7.0 the panel was called 7ZONE Toolkit.
 
+## 2.7.0 (2026-12-22)
+
+- 7ZONE account, optional: your layout, favorites, presets and options are saved and come back on any PC.
+- Sign in with a code sent to your email, no password. It's the same account as our other apps on this PC.
+- Your settings are locked on your PC before they go up. Not even we can open them.
+- Nothing is replaced without asking, and a copy of what was here is kept first.
+- Rest the mouse on something, or press and hold it, to see what it does.
+- New Send feedback button, and our other apps, in Settings › About.
+- New installer screens, the same in all our apps.
+- The Discord sign-in is still there for Games, alerts and your phone.
+- Not yet tested inside After Effects itself: we tested it in a copy of its panel window.
+
 ## 2.6.1 (2026-12-22)
 
 - You can turn error reports off in Settings › Bugs and crashes.
