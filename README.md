@@ -45,11 +45,11 @@
 2. Download `7ZONE-Nexus-Setup.exe` from **[Releases](../../releases/latest)** and run it. Windows asks for permission because a small helper plug-in goes into the After Effects folder.
 3. Open After Effects and go to **Window › Extensions › 7ZONE Nexus**. It opens in the language you picked in the installer, and a short setup helps you choose your tabs.
 
-Run the same installer again to repair, do a clean install or uninstall.
+Run the same installer again to repair, do a clean install or uninstall. A clean install keeps your presets and palettes.
 
 **Why is it so big?** The AI models (subtitles, background removal, depth, upscale) and FFmpeg, the video converter, come inside. That's why those tools run on your PC instead of on a website.
 
-The setup also offers free trials of our [paid plug-ins](https://github.com/nekokokutan/ae-plugins). They're optional and start unticked. Nexus also comes with every [7ZONE plug-in pack](https://nekokokutan.gumroad.com/l/7zone_plugins_ae). Nexus itself is free: no account needed, no activation. Tested on After Effects 2024 and 2025, no macOS version.
+The setup also offers free trials of our [paid plug-ins](https://github.com/nekokokutan/ae-plugins). They're optional and start unticked. Nexus also comes with every [7ZONE plug-in pack](https://nekokokutan.gumroad.com/l/7zone_plugins_ae). Nexus itself is free: no account needed, no activation. Made for After Effects 2024 and 2025, no macOS version.
 
 ## ✦ Is it safe?
 
@@ -57,7 +57,7 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 - **What goes online:** the browser, downloads and update checks. Subtitles, background removal, upscale and noise reduction run on your PC. Signing in with Discord is optional: it saves your Nexus settings and your PC's name to your 7ZONE account.
 - **Error reports:** if something breaks, Nexus sends a report to 7zone.com.br by itself: the error, the last buttons you clicked, your After Effects version, your PC specs, whether our paid plug-ins are activated, and a random ID. File paths are removed first. There's no off switch, but **Settings › Bugs and crashes** shows exactly what is sent.
 - **Discord:** if Discord is open, your profile shows the project and comp you're working on. This starts on, so if you're on client work, hide the names or turn it off in the Discord tab. Render alerts are off until you turn them on and add your own webhook (a link that lets Nexus post in your channel).
-- **Updates:** a new version downloads from this page's Releases, only runs if our signature and its SHA-256 match, and installs after you close After Effects. Prefer to be asked first? Turn off **Update without asking** in **Settings › About**.
+- **Updates:** a new version downloads from this page's Releases, only runs if our signature and its SHA-256 match, and installs after you close After Effects, never during a render. The panel shows the download as it goes. Prefer to be asked first? Turn off **Update without asking** in **Settings › About**.
 
 > [!CAUTION]
 > **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
@@ -72,6 +72,7 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 <a href="https://github.com/nekokokutan/ae-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/ae-plugins-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/ae-plugins-light.png" width="96" alt="AE plug-ins"></picture></a>
 <a href="https://github.com/nekokokutan/flare"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/vigia-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/vigia-light.png" width="96" alt="Flare"></picture></a>
 <a href="https://github.com/nekokokutan/nowbar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7-widget-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7-widget-light.png" width="96" alt="Nowbar"></picture></a>
+<a href="https://github.com/nekokokutan/whisk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/whisk-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/whisk-light.png" width="96" alt="Whisk"></picture></a>
 <a href="https://github.com/nekokokutan/flow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7zone-bot-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7zone-bot-light.png" width="96" alt="Flow"></picture></a>
 </p>
 
