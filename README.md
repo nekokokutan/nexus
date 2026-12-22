@@ -58,6 +58,7 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 - **Error reports:** if something breaks, Nexus sends a report to 7zone.com.br by itself: the error, the last buttons you clicked, your After Effects version, your PC specs, whether our paid plug-ins are activated, and a random ID. File paths are removed first. There's no off switch, but **Settings › Bugs and crashes** shows exactly what is sent.
 - **Discord:** if Discord is open, your profile shows the project and comp you're working on. This starts on, so if you're on client work, hide the names or turn it off in the Discord tab. Render alerts are off until you turn them on and add your own webhook (a link that lets Nexus post in your channel).
 - **Updates:** a new version downloads from this page's Releases, only runs if our signature and its SHA-256 match, and installs after you close After Effects, never during a render. The panel shows the download as it goes. Prefer to be asked first? Turn off **Update without asking** in **Settings › About**.
+- **Your data:** what each app keeps, what goes online and how to delete it, in plain words, is in [Privacy](PRIVACY.md#nexus).
 
 > [!CAUTION]
 > **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
