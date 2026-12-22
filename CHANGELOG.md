@@ -2,6 +2,11 @@
 
 Versions before 2.5.0 predate GitHub. Their dates are the day each version was put together. Up to 1.7.0 the panel was called 7ZONE Toolkit.
 
+## 2.7.2 (2026-12-22)
+
+- The setup guide now ends by showing how to get your first result in seconds.
+- Shortcut names in the guide now show in Portuguese.
+
 ## 2.7.1 (2026-12-22)
 
 - Security: the installer only loads Windows files from Windows itself, never a file left next to it. Comes with plug-ins 1.2.1.
