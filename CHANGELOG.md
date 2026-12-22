@@ -2,6 +2,13 @@
 
 Versions before 2.5.0 predate GitHub. Their dates are the day each version was put together. Up to 1.7.0 the panel was called 7ZONE Toolkit.
 
+## 2.6.1 (2026-12-22)
+
+- You can turn error reports off in Settings › Bugs and crashes.
+- Error reports now filter out the names of comps, layers and project files that After Effects writes in its messages.
+- The help, the guide and the installer now say exactly what stays on your PC and what leaves it.
+- Not yet tested inside After Effects itself.
+
 ## 2.6.0 (2026-12-21)
 
 - The installer asks Portuguese or English first, and the panel opens in that language.
