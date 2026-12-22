@@ -4,6 +4,7 @@ Versions before 2.5.0 predate GitHub. Their dates are the day each version was p
 
 ## 2.7.1 (2026-12-22)
 
+- Security: the installer only loads Windows files from Windows itself, never a file left next to it. Comes with plug-ins 1.2.1.
 - What's new now shows what is really new, with a button that takes you to each one.
 - The error report page lists everything that goes along: app versions, screen size, a random PC code and whether a plug-in license is active.
 - Signing out or deleting the account asks for a real confirmation. It expires in 5 seconds, and a double click doesn't count.
