@@ -24,12 +24,12 @@
 
 **1. Animate faster.** An ease graph you drag, and 40+ tools you find in one search.
 
-<p align="center"><img src="media/ease.gif" alt="Eases you can drag" width="100%"></p>
-<p align="center"><img src="media/search.gif" alt="Every tool, one search" width="100%"></p>
+<p align="center"><img src="media/ease-2.gif" alt="Eases you can drag: move the curve or pick a preset" width="100%"></p>
+<p align="center"><img src="media/search-2.gif" alt="Every tool, one search: type bounce, wiggle or align" width="100%"></p>
 
-**2. Keep references and client files at hand.** Browser, PDFs, images and downloads in tabs, right next to your comp.
+**2. Keep everything in one panel.** Rigging, 3D, audio, docs and your saved versions each get a tab. So do the browser and your downloads, right next to your comp.
 
-<p align="center"><img src="media/tabs.gif" alt="A studio in one panel" width="100%"></p>
+<p align="center"><img src="media/tabs.gif" alt="A studio in one panel: the Rig, 3D, Audio, Docs, Project and Tools tabs" width="100%"></p>
 
 **3. Make subtitles.** Nexus writes them down from your audio on your own PC, you fix the text, then pick one of 10 animated styles.
 
