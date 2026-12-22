@@ -43,7 +43,9 @@
 
 1. Save your project and close After Effects.
 2. Download `7ZONE-Nexus-Setup.exe` from **[Releases](../../releases/latest)** and run it. Windows asks for permission because a small helper plug-in goes into the After Effects folder.
-3. Open After Effects and go to **Window › Extensions › 7ZONE Nexus**. A short setup helps you pick your language and tabs.
+3. Open After Effects and go to **Window › Extensions › 7ZONE Nexus**. It opens in the language you picked in the installer, and a short setup helps you choose your tabs.
+
+Run the same installer again to repair, do a clean install or uninstall.
 
 **Why is it so big?** The AI models (subtitles, background removal, depth, upscale) and FFmpeg, the video converter, come inside. That's why those tools run on your PC instead of on a website.
 
@@ -55,7 +57,7 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 - **What goes online:** the browser, downloads and update checks. Subtitles, background removal, upscale and noise reduction run on your PC. Signing in with Discord is optional: it saves your Nexus settings and your PC's name to your 7ZONE account.
 - **Error reports:** if something breaks, Nexus sends a report to 7zone.com.br by itself: the error, the last buttons you clicked, your After Effects version, your PC specs, whether our paid plug-ins are activated, and a random ID. File paths are removed first. There's no off switch, but **Settings › Bugs and crashes** shows exactly what is sent.
 - **Discord:** if Discord is open, your profile shows the project and comp you're working on. This starts on, so if you're on client work, hide the names or turn it off in the Discord tab. Render alerts are off until you turn them on and add your own webhook (a link that lets Nexus post in your channel).
-- **Updates:** a new version downloads from this page's Releases, gets checked to be the real file (SHA-256) and installs after you close After Effects. You can turn that off in **Settings › Startup**.
+- **Updates:** a new version downloads from this page's Releases, only runs if our signature and its SHA-256 match, and installs after you close After Effects. Prefer to be asked first? Turn off **Update without asking** in **Settings › About**.
 
 > [!CAUTION]
 > **Windows may say this app could be a virus. It isn't.** The installer just doesn't have a paid Windows signature yet, so SmartScreen shows a blue "Windows protected your PC" screen.
@@ -75,4 +77,4 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 
 ---
 
-<p><sub>Clips recorded from the real panel. This page hosts the downloads and shows what Nexus does. © 7ZONE.</sub></p>
+<p><sub>Clips recorded from the real panel. This page hosts the downloads and shows what Nexus does. What changed in each version: <a href="CHANGELOG.md">CHANGELOG</a>. © 7ZONE.</sub></p>
