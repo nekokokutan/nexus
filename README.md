@@ -11,6 +11,8 @@
   <a href="../../releases/latest"><img src="media/download.png" alt="Download Nexus" width="360"></a>
 </p>
 
+<p align="center"><b>✦ New in 2.7:</b> an optional <a href="#-is-it-safe">7ZONE account</a>. Your layout, favorites and presets come back on any PC.</p>
+
 <p align="center"><sub>Windows showed a warning? <a href="#-is-it-safe">It's not a virus, here's why</a>.</sub></p>
 
 <p align="center"><b>Free · Windows 64-bit only · After Effects 2024 and 2025 · English and Portuguese</b> · about 500 MB</p>
@@ -45,7 +47,7 @@
 2. Download `7ZONE-Nexus-Setup.exe` from **[Releases](../../releases/latest)** and run it. Windows asks for permission because a small helper plug-in goes into the After Effects folder.
 3. Open After Effects and go to **Window › Extensions › 7ZONE Nexus**. It opens in the language you picked in the installer, and a short setup helps you choose your tabs.
 
-Run the same installer again to repair, do a clean install or uninstall. A clean install keeps your presets and palettes.
+Run the same installer again to repair, do a clean install or uninstall. A clean install keeps your presets and palettes. Not sure what something in the panel does? Rest the mouse on it, or press and hold.
 
 **Why is it so big?** The AI models (subtitles, background removal, depth, upscale) and FFmpeg, the video converter, come inside. That's why those tools run on your PC instead of on a website.
 
@@ -54,7 +56,7 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 ## ✦ Is it safe?
 
 - **Who makes it:** Neko_Kokutan, under the name 7ZONE. Nexus is closed source, so the code isn't on this page.
-- **What goes online:** the browser, downloads and update checks. Subtitles, background removal, upscale and noise reduction run on your PC. The 7ZONE account is optional: it keeps your layout, favorites, presets and options and brings them back on any PC. They're locked on your PC before they go up, and we can't open them. Signing in with Discord is optional too, for Games, alerts and the phone panel.
+- **What goes online:** the browser, downloads and update checks. Subtitles, background removal, upscale and noise reduction run on your PC. The 7ZONE account is optional: it keeps your layout, favorites, presets and options and brings them back on any PC. You sign in with a code sent to your email, no password. They're locked on your PC before they go up, and we can't open them. Save your recovery code: without it, or another signed-in PC, that copy can't be recovered. Signing in with Discord is optional too, for Games, alerts and the phone panel. If you click **Send feedback**, your message goes through our server to our Discord, where everyone can read it, without your name or email.
 - **Error reports:** if something breaks, Nexus sends a report to 7zone.com.br by itself: the error, the last buttons you clicked, your After Effects version, your PC specs, whether our paid plug-ins are activated, and a random ID. File paths, emails and the names of comps and layers are removed first, though a name may still slip through. **Settings › Bugs and crashes** shows exactly what is sent and lets you turn it off.
 - **Discord:** if Discord is open, your profile shows the project and comp you're working on. This starts on, so if you're on client work, hide the names or turn it off in the Discord tab. Render alerts are off until you turn them on and add your own webhook (a link that lets Nexus post in your channel).
 - **Updates:** a new version downloads from this page's Releases, only runs if our signature and its SHA-256 match, and installs after you close After Effects, never during a render. The panel shows the download as it goes. Prefer to be asked first? Turn off **Update without asking** in **Settings › About**.
@@ -67,7 +69,7 @@ The setup also offers free trials of our [paid plug-ins](https://github.com/neko
 
 ## ✦ Come say hi
 
-Found a bug? Got an idea for Nexus? Need a hand? Tell us on the **[7ZONE Discord](https://dc.7zone.com.br)**. English and Portuguese are both fine.
+Found a bug? Got an idea for Nexus? Need a hand? Use **Send feedback** in **Settings › About**, or tell us on the **[7ZONE Discord](https://dc.7zone.com.br)**. English and Portuguese are both fine.
 
 ## ✦ Our other apps
 
