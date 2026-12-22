@@ -2,6 +2,15 @@
 
 Versions before 2.5.0 predate GitHub. Their dates are the day each version was put together. Up to 1.7.0 the panel was called 7ZONE Toolkit.
 
+## 2.7.1 (2026-12-22)
+
+- What's new now shows what is really new, with a button that takes you to each one.
+- The error report page lists everything that goes along: app versions, screen size, a random PC code and whether a plug-in license is active.
+- Signing out or deleting the account asks for a real confirmation. It expires in 5 seconds, and a double click doesn't count.
+- Signing out tells you that coming back needs your recovery code.
+- Lost your recovery code? The sign-in window now sends you to the right place.
+- Portuguese fixes: Light in 3D, Back in Parallax and Open in the time tracker had the wrong word.
+
 ## 2.7.0 (2026-12-22)
 
 - 7ZONE account, optional: your layout, favorites, presets and options are saved and come back on any PC.
