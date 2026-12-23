@@ -2,6 +2,14 @@
 
 Versions before 2.5.0 predate GitHub. Their dates are the day each version was put together. Up to 1.7.0 the panel was called 7ZONE Toolkit.
 
+## 2.7.3 (2026-12-23)
+
+- New game, Mimi's Key Shop: build keyboards by hand for each customer, then type on them to hear how they sound.
+- One screen to sign in or create your account: type your email, no password.
+- Too many wrong codes now says so, instead of saying the code expired.
+- Automatic captions now work when your Windows user name has accents.
+- Our other apps now open their page on 7zone.com.br.
+
 ## 2.7.2 (2026-12-22)
 
 - The setup guide now ends by showing how to get your first result in seconds.

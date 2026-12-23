@@ -45,7 +45,7 @@
 - **Media**: convert video and audio, cut silences, clean a voice, split vocals, remove backgrounds, upscale 2x to 4x.
 - **Render**: a render queue in a separate process, so you keep working while it renders. Discord alerts when it's done.
 - **Audio**: a small mixer inside AE: tracks, 29 effects, AI noise reduction, and cutting pauses and retakes from the transcript.
-- **Notes, Time, Games**: project notes with timecode links, real time tracking per project, and 26 games, most of them teaching After Effects.
+- **Notes, Time, Games**: project notes with timecode links, real time tracking per project, and 39 games, 14 of them teaching After Effects.
 
 </details>
 
