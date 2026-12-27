@@ -2,6 +2,11 @@
 
 Versions before 2.5.0 predate GitHub. Their dates are the day each version was put together. Up to 1.7.0 the panel was called 7ZONE Toolkit.
 
+## 2.7.4 (2026-12-27)
+
+- Weekly reminder for people without a 7ZONE account: a small card with one line per week. "Not now" closes it, and people with an account never see it.
+- 7PhysX updated (plug-ins 1.2.2).
+
 ## 2.7.3 (2026-12-23)
 
 - New game, Mimi's Key Shop: build keyboards by hand for each customer, then type on them to hear how they sound.
